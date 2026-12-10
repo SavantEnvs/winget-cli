@@ -1,0 +1,2 @@
+# Upstream checks text out as CRLF (root .gitattributes); the integration layer runs on Linux.
+* text=auto eol=lf

@@ -1,0 +1,9 @@
+project: savantenvs/winget-cli
+target: yaml_load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/yaml_load/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/yaml_load
+    libfuzzer: true
+    timeout: 10

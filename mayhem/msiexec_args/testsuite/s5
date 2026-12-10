@@ -1,0 +1,1 @@
+/i pkg.msi /lv! out.log TRANSFORMS=t.mst %P=1

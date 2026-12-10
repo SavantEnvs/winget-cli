@@ -1,0 +1,9 @@
+project: savantenvs/winget-cli
+target: pure_zip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pure_zip/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/pure_zip
+    libfuzzer: true
+    timeout: 10
